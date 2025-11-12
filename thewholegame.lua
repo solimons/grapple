@@ -1,4 +1,4 @@
--- settings for the grappling hook cuz why not, just thought it makes it look cooler lol
+-- settings for the grappling hook cuz why not, just thought it makes it look cooler lol (and it means i can config it easily when i want to make something faster paced !!)
 local settings = {
 	MAX_DIST = 200, -- how far you can grapple in studs
 	ALLOWED_MATERIALS = {Enum.Material.WoodPlanks}, -- what surfaces
